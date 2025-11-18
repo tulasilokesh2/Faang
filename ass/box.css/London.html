@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>London Places</title>
+    <style>
+        body{
+            margin: 0px;
+            background-color: lightskyblue;
+            
+        }
+        .navigation {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px;
+        }
+        a{
+            margin: 0 15px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+        }
+         .PlaceNameCard{
+            border: 1px solid black;
+            padding: 10px;
+            width: 300px;
+            height: 360px;
+            border-radius: 10px;
+            box-shadow: 5px 5px grey;
+            background-color: aquamarine;
+            margin: 10px;
+        }
+        .PlaceNameCard:hover{
+            transform: translateY(-38px);
+            transition: transform 5s ease-in;
+            background-color:lightblue;
+            box-shadow: 5px 5px lightcoral;
+        }
+        .PlaceCards{
+            display: flex;
+            place-items: center;
+            width: 200px;
+            margin-left: 150px;
+            margin-top: 130px;
+        }
+        .PlacesImage{
+            border-radius: 50px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navigation" style="background-color: crimson;color:white;height: 70px;">
+        <img src="travel.jpeg" alt="Travel_Logo" width="70px">
+        <div class="Places">
+            <a href="India.html" >India</a>
+            <a href="London.html" >London</a>
+            <a href="Austraila.html" >Austraila</a>
+            <a href="Canada.html" >Canada</a>
+        </div>
+            </nav>
+    <div class="PlaceCards">
+         <div class="PlaceNameCard" >
+            <img class="PlacesImage" src="london.jpeg" alt="No Image" width="250px" height="180px">
+            <p style="text-align: center;font-weight: bolder;">Inspirato</p>
+             <p>Inspirato offers an array of luxe residences and rooms across London. Two-bedroom residences Bondfield and Wintringham boast chic and spacious accommodations near the Palace, each with a private terrace overlooking Vandon Street.</p>
+             </div>
+        <div class="PlaceNameCard">
+            <img class="PlacesImage" src="olympics.jpeg" alt="No Image" width="250px" height="200px">
+            <p style="text-align: center;font-weight: bolder;color: blueviolet;">Olympic</p>
+            <p>Built for the Olympic Games London 2012, London Stadium at Queen Elizabeth Olympic Park is home to both West Ham United Football Club and UK Athletics. </p>
+         </div>
+        <div class="PlaceNameCard">
+            <img class="PlacesImage" src="winter wonerland.jpg" alt="No Image" width="250px" height="180px">
+            <p style="text-align: center;font-weight: bolder;">Wonderland</p>
+            <p>January is the perfect time to explore London without the crowds for budget-friendly adventures. Many of city's top theatre and musicals, restaurants and bars present opportunities for discounted tickets and affordable meal deals.</p>
+         </div>
+        <div class="PlaceNameCard">
+            <img class="PlacesImage" src="hyde park winter.webp" alt="No Image" width="250px" height="170px">
+            <p style="text-align: center;font-weight: bolder;">Hydepark</p>
+            <p>Experience unforgettable Christmas activities in London during the festive season at Hyde Park Winter Wonderland! From thrilling rides and festive games to enchanting shows and delicious food & drinks, there’s something for everyone to enjoy during over six magical weeks</p> 
+        </div>
+    </div>
+</body>
+</html>

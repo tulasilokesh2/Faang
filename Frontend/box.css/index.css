@@ -1,0 +1,21 @@
+  body{
+            margin: 0px;
+            background-color: lightskyblue;
+            
+        }
+        .navigation {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px;
+        }
+           a{
+            margin: 0 15px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+        }
+        .head{
+            margin: 200px 0 0 400px;
+            font-size: 30px;
+        }

@@ -1,0 +1,33 @@
+html
+  head
+    title Students List
+    link(rel="stylesheet" href="/form.css")
+  body(class="page-container")
+    h1 Students List
+    form(action = "/filter-by-name" method = "POST")
+        input(type = 'text' placeholder = "name" name = "name")
+        button(type = "submit") filter by name 
+    //- form(action = "/filter-by-contact" method = "POST")
+    //-     input(type = 'text' placeholder = "contact" name = "mobile")
+    //-     button(type = "submit") filter by contact
+    form(action = "/filter-by-course" method = "POST")
+        input(type = "text" placeholder = "course" name = "course")
+        button(type = "submit") filter by course
+    
+    form(action="/students" method="GET")
+      button(type="submit") Show All
+
+    table(border="1")
+      thead    
+        tr
+          th Name
+          th Mobile
+          th Email
+          th Course
+      tbody
+        each student in students
+          tr
+            td= student.name
+            td= student.mobile
+            td= student.email
+            td= student.course

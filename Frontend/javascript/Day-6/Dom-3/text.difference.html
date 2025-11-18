@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="one"></div>
+    <div id="two"></div>
+    <div id="three"></div>
+    <div id="four">This is sample text.<span style="display: none;">This is hidden content</span> </div>
+    <script>
+        let one=document.getElementById("one");
+        let two=document.getElementById("two");
+        let three=document.getElementById("three");
+        let four=document.getElementById("four");
+        one.innerText="<h1>Iam Lokesh tulasi</h1>";
+        two.textContent="<h1>Iam Lokesh tulasi</h1>";
+        three.innerHTML="<h1>Iam Lokesh tulasi</h1>";
+        let text=four.innerText;
+        let text1=four.textContent;
+        console.log(text);
+        console.log(text1)
+    </script>
+</body>
+</html>    

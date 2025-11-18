@@ -1,0 +1,1 @@
+[{"name":"Tulasi Lokesh","mobile":"08790354672","email":"tulasilokesh2@gmail.com","course":"Data Analytics"},{"name":"Gopi","mobile":"123","email":"abhiramnaidu093@gmail.com","course":"Cyber Security"},{"name":"chinna","mobile":"456","email":"chinna@1213gmail.com","course":"Web Development"}]

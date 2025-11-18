@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="box">This is class element</div>
+    <div id="box">This is id element</div>
+    <p>This is tag element</p>
+    <script>
+        let x=document.querySelectorAll(".box");
+        console.log(x)
+        x[0].style.color="red";
+        let y=document.querySelector("#box");
+        console.log(y);
+        let z=document.querySelector("p");
+        console.log(z)
+    </script>
+</body>
+</html>

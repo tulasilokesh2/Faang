@@ -1,0 +1,34 @@
+body {
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.dot-container {
+  display: flex;
+  gap: 10px;
+}
+
+.dot {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  animation: bounce 1s infinite ease-in-out;
+}
+
+.red { background: #EA4335; animation-delay: 0s; }
+.blue { background: #4285F4; animation-delay: 0.1s; }
+.green { background: #34A853; animation-delay: 0.2s; }
+.yellow { background: #FBBC05; animation-delay: 0.3s; }
+.orange { background: #F57C00; animation-delay: 0.4s; }
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+}

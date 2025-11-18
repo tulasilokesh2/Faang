@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <style>
+        div{
+            background-color: crimson;
+            height: 100px;
+        }
+    </style>
+</head>
+<body>
+    <div id="box"></div>
+    <input type="text" name="name" id="name">
+ <button onclick="display()">change color </button>
+  <script>
+        function display(){
+            let a=document.getElementById("name")
+             let b=document.getElementById("box")
+            b.style.backgroundColor=a.value
+ }
+</script>
+</body>
+</html>

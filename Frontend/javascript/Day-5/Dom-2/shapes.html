@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            height: 100vh;
+             display: flex;
+            flex-direction: column;
+          justify-content: center;
+            align-items: center;
+         }
+    </style>
+</head>
+<body>
+    <div class="container">
+    <div id="shape">click another shape</div>
+    <div>
+        <button id="rectangle">Rectangle</button>
+        <button id="circle">Circle</button>
+        <button id="square">Square</button>
+    </div>
+    </div>
+    <script>
+        let shape=document.getElementById("shape");
+        let rectangle=document.getElementById("rectangle");
+        let circle=document.getElementById("circle");
+        let square=document.getElementById("square");
+
+        rectangle.addEventListener("click",function(){
+        shape.style.height="100px";
+        shape.style.width="300px";
+        shape.style.backgroundColor="red";
+        shape.style.marginBottom="10px";
+        shape.style.borderRadius="0px";
+        shape.innerText="";
+         })
+
+          circle.addEventListener("click",function(){
+        shape.style.height="300px";
+        shape.style.width="300px";
+        shape.style.backgroundColor="blue";
+        shape.style.borderRadius="50%";
+        shape.style.marginBottom="10px";
+        shape.innerText="";
+         })
+
+          square.addEventListener("click",function(){
+        shape.style.height="200px";
+        shape.style.width="200px";
+        shape.style.backgroundColor="orange";
+        shape.style.marginBottom="10px";
+        shape.style.borderRadius="0px";
+        shape.innerText="";
+         })
+
+    </script>
+</body>
+</html>

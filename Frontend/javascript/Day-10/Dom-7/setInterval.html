@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <h1>SetInterval</h1>
+     <script>
+        let count=0;
+        console.log(1);
+        console.log(2);
+        let x=setInterval(()=> {
+        console.log(3);
+        count++;
+        if(count==5){
+            clearInterval(x);
+        }
+    },1000);
+    console.log(4);
+    console.log(5);
+     </script>
+</body>
+</html>

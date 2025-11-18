@@ -1,0 +1,59 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="form.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="page-container">
+      <h1>Add New Contact</h1>
+      <form action="/add-new-contact" method="POST" class="contact-form">
+        <div class="item-container">
+          <label for="name" class="label-item">Name</label>
+          <br />
+          <input
+                      type="text"
+            id="name"
+            placeholder="Enter Your Name"
+            name="name"
+          />
+          <br />
+        </div>
+        <div class="item-container">
+          <label for="mobile" class="label-item">Mobile</label>
+          <br />
+          <input
+            type="text"
+            id="mobile"
+            placeholder="Enter Mobile Number"
+            name="mobile"
+          />
+        </div>
+        <div class="item-container">
+          <label for="email" class="label-item">Email</label>
+          <br />
+          <input
+            type="text"
+            id="email"
+            placeholder="Enter Email"
+            name="email"
+          />
+        </div>
+        <div class="item-container">
+          <label for="course" class="label-item">Course</label>
+          <br />
+          <select name="course" id="course">
+            <option value="" default>--Select Course--</option>
+            <option value="Cyber Security">Cyber Security</option>
+            <option value="Data Science">Data Science</option>
+            <option value="Data Analytics">Data Analytics</option>
+            <option value="AI">AI</option>
+            <option value="Web Development">Web Development</option>
+          </select>
+        </div>
+        <button type="submit">Add contact</button>
+      </form>
+    </div>
+  </body>
+</html>

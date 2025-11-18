@@ -1,0 +1,27 @@
+<!-- .Create two input fields and four buttons to take input from user and perform mathematical operations like add,sub,mul and div.Display the result value below the button. -->
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ </head>
+ <body>
+    <input type="number" id="first" placeholder="Enter your first number">
+     <input type="number" id="second" placeholder="Enter your second number">
+     <p id="paragraph">0</p>
+     <button onclick="add()">add</button>
+    <button onclick="sub()">sub</button>
+    <button onclick="mul()">mul</button>
+    <button onclick="div()">div</button>
+    <script>
+    let a=document.getElementById("first");
+    let b=document.getElementById("second");
+     function sub(){
+     document.getElementById("paragraph");
+     let l=Number(a.value)-Number(b.value);
+     document.getElementById("paragraph").innerText=l
+     }
+    </script>
+ </body>
+ </html>

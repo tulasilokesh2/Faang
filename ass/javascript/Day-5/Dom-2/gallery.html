@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>My gallery</h1>
+    <input type="url" name="" id="photo">
+    <button id="btn">Add image</button>
+    <div id="mygallery"></div>
+    <script>
+        let l=document.getElementById("photo");
+        let button =document.getElementById("btn");
+        let image =document.getElementById("mygallery");
+        button.addEventListener("click",function(){
+            let newimage=document.createElement("img");
+            newimage.src=l.value;
+            image.appendChild(newimage);
+            data.value=""
+        })
+
+        
+    </script>
+</body>
+</html>

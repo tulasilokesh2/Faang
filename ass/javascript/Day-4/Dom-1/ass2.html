@@ -1,0 +1,52 @@
+<!-- Create 4 different divs with a different colour names in it and add script to change that div to that div colour on mouse over and then to its initial state on mouse out -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+        height: 100px;
+          background-color: cadetblue;
+          margin: 25px;
+        }
+    </style>
+</head>
+<body>
+    <div id="one"></div>
+    <div id="two"></div>
+    <div id="three"></div>
+    <div id="four"></div>
+    <script>
+ let l=document.getElementById("one");
+        l.addEventListener("mouseover",function (){
+            l.style.backgroundColor="red";
+        })
+        l.addEventListener("mouseout",function (){
+            l.style.backgroundColor=""
+        })
+ let o=document.getElementById("two");
+        o.addEventListener("mouseover",function (){
+            o.style.backgroundColor="blue";
+        })
+        o.addEventListener("mouseout",function (){
+            o.style.backgroundColor=""
+        })
+let k=document.getElementById("three");
+        k.addEventListener("mouseover",function (){
+            k.style.backgroundColor="orange";
+        })
+        k.addEventListener("mouseout",function (){
+            k.style.backgroundColor=""
+        })
+ let e=document.getElementById("four");
+        e.addEventListener("mouseover",function (){
+            e.style.backgroundColor="green";
+        })
+        e.addEventListener("mouseout",function (){
+            e.style.backgroundColor=""
+        })
+    </script>
+</body>
+</html>

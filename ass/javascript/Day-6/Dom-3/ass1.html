@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display:flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            padding: 50px;
+        }
+        .card{
+            height:400px;
+            width: 300px;
+            display:flex ;
+             flex-direction: column;
+            background-color:black;
+            justify-content: end;
+            align-items: center;
+        }
+        #result{
+            height:30%;
+            text-align: right;
+            padding-top:40px;
+            padding-bottom: 20px;
+            color:white;
+            padding-right: 10px;
+            font-size: 30px;
+    
+         }
+        #operators{
+            display: grid;
+            height: 70%;
+            width:300px;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+        }
+        button{
+            background-color: black;
+            color: white;
+    font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+        <div id="result">0
+
+        </div>
+       <div id="operators">
+       <button id="reset">Ac</button>
+       <button id="back"><-</button>
+       <button id="plusMinus">+/-</button>
+        <button id="division">/</button>
+       <button id="multiply">X</button>
+        <button id="nine">9</button>
+       <button id="eight">8</button>
+       <button id="seven">7</button>
+       <button id="sub">-</button>
+       <button id="six">6</button>
+       <button id="five">5</button>
+       <button id="four">4</button>
+       <button id="add">+</button>
+       <button id="three">3</button>
+       <button id="two">2</button>
+       <button id="one">1</button>
+       <button id="zero">0</button>
+       <button id="dot">.</button>
+       <button id="percent">%</button>
+       <button id="equal">=</button>
+       </div>
+        </div>
+    </div>
+    <script>
+        let string =""
+        let one=document.getElementById("one");
+        let two=document.getElementById("two");
+        let three=document.getElementById("three");
+        let four=document.getElementById("four");
+        let five=document.getElementById("five");
+        let six=document.getElementById("six");
+        let seven=document.getElementById("seven");
+        let eight=document.getElementById("eight");
+        let nine=document.getElementById("nine");
+        let zero=document.getElementById("zero");
+        let add=document.getElementById("add");
+        let sub=document.getElementById("sub");
+        let multiply=document.getElementById("multiply");
+        let division=document.getElementById("division");
+        let percent=document.getElementById("percent");
+        let dot=document.getElementById("dot");
+        let back=document.getElementById("back");
+        let reset=document.getElementById("reset");
+        let equal=document.getElementById("equal");
+        let result=document.getElementById("result");
+        
+        one.addEventListener("click",function(){
+            string +=1
+            result.innerText = string
+        })
+         two.addEventListener("click",function(){
+            string +=2
+            result.innerText = string
+        })
+          three.addEventListener("click",function(){
+            string +=3
+            result.innerText = string
+        })
+         four.addEventListener("click",function(){
+            string +=4
+            result.innerText = string
+        })
+          five.addEventListener("click",function(){
+            string +=5
+            result.innerText = string
+        })
+         six.addEventListener("click",function(){
+            string +=6
+            result.innerText = string
+        })
+          seven.addEventListener("click",function(){
+            string +=7
+            result.innerText = string
+        })
+         eight.addEventListener("click",function(){
+            string +=8
+            result.innerText = string
+        })
+          nine.addEventListener("click",function(){
+            string +=9
+            result.innerText = string
+        })
+         zero.addEventListener("click",function(){
+            string +=0
+            result.innerText = string
+        })
+          add.addEventListener("click",function(){
+            string +="+"
+            result.innerText = string
+        })
+         sub.addEventListener("click",function(){
+            string +="-"
+            result.innerText = string
+        })
+           multiply.addEventListener("click",function(){
+            string +="*"
+            result.innerText = string
+        })
+         division.addEventListener("click",function(){
+            string +="/"
+            result.innerText = string
+        })
+          percent.addEventListener("click",function(){
+            string +="%"
+            result.innerText = string
+        })
+         dot.addEventListener("click",function(){
+            string +="."
+            result.innerText = string
+         })
+          back.addEventListener("click",function(){
+            string +="<-"
+            result.innerText = string
+        })
+         reset.addEventListener("click",function(){
+            string +="Ac"
+            result.innerText =string
+        })
+          equal.addEventListener("click",function(){
+            string +=""
+            result.innerText = string
+        })
+         result.addEventListener("click",function(){
+            string +=""
+            result.innerText = string
+         })
+    </script>
+</body>
+</html>

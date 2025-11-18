@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #parent{
+            height: 70vh;
+            /* width: 100vw; */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: 2px solid lightseagreen;
+        }
+        #box{
+            height: 150px;
+            width: 150px;
+            background-color: red;
+        }
+
+    </style>
+</head>
+<body>
+    <div id="parent">
+        <div id="box"></div>
+    </div>
+    <button id="top">move top</button>
+   <button id="right">move right</button>
+    <button id="bottom">move bottom</button>
+    <button id="left">move left</button>
+    <button id="reset">Reset</button>
+    <script>
+        let box=document.getElementById("box");
+        let l=document.getElementById("top");
+        let o=document.getElementById("right");
+        let v=document.getElementById("bottom");
+        let e=document.getElementById("left");
+        let f=document.getElementById("reset")
+        l.addEventListener("click",function(){
+            box.style.transform="translateY(-100%)";
+            box.style.transition="ease-in-out 2s";
+        })
+         o.addEventListener("click",function(){
+            box.style.transform="translateX(100%)";
+            box.style.transition="linear 2s";
+        })
+         v.addEventListener("click",function(){
+            box.style.transform="translateY(100%)";
+            box.style.transition="2s";
+        })
+         e.addEventListener("click",function(){
+            box.style.transform="translateX(-100%)";
+            box.style.transition="ease 2s";
+         })
+         f.addEventListener("click",function(){
+        box.style.transform="translate(0)";
+        })
+
+        
+    </script>
+</body>
+</html>

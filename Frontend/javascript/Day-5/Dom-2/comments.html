@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <input type="text" name="" id="comment" placeholder="Type comment">
+    <button id="btn">Post comment</button>
+    <div id="comments"></div>
+    <script>
+        let x = document.getElementById("comment");
+        let button = document.getElementById("btn");
+        let comments = document.getElementById("comments");
+        button.addEventListener("click", function () {
+            let newComment = document.createElement("div");
+            newComment.innerText = x.value;
+            comments.appendChild(newComment);
+        })
+    </script>
+</body>
+
+</html>

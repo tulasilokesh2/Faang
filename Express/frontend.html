@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <ul id="l"></ul>
+<script>
+    const ul=document.getElementById("l")
+    fetch("http://localhost:3000/app")
+    .then(res=>res.json())
+    .then((data)=>{
+        data.forEach((i)=>{
+            var li=document.createElement("li");
+            li.innerText=i.title;
+            var btn=document.createElement("button");
+            btn.innerText="update";
+            var id =i.id;
+            console.log(id);
+            btn.addEventListener("click",function(){
+             var nn=prompt("edit title:",i.title)
+             fetch(`http://localhost:3000/app/${id}`,{
+                method:"PUT",
+                headers:{
+                    'Content-Type':'application/json'
+                },
+                body:JSON.stringify({title:nn})
+             })
+             .then(res=>res.json())
+             .then(updatedItem =>{
+                li.innerText=updatedItem.title;
+                li.appendChild(btn);
+             });
+            })
+            li.appendChild(btn)
+            ul.appendChild(li)
+        });
+        document.body.appendChild(ul)
+    })
+</script>
+</body>
+</html> 

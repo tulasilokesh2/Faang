@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>This is sample text</h1>
+    <div class="box"></div>
+    <div class="box"></div>
+    <div class="box"></div>
+    <script>
+    let a=document.getElementsByClassName("box");
+     console.log(a) ;    //   selects Elementby classname and returns htmlcollections.
+    let b=document.getElementsByTagName("div");
+    console.log(b)        //   selects Elementby classname and returns htmlcollections.
+     let query=document.querySelectorAll(".box");
+     console.log(query);       //   selects Elementby classname and returns nodetext.
+    </script>
+</body>
+</html>
